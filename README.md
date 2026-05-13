@@ -1,5 +1,21 @@
 # Crush
 
+## Build & Install from Source
+
+**Run locally:**
+
+```bash
+make run
+```
+
+**Build and install (replaces the system binary):**
+
+```bash
+make install
+```
+
+> A backup of the previous binary is saved to `/usr/bin/crush.bak` before replacing it.
+
 <p align="center">
     <a href="https://stuff.charm.sh/crush/charm-crush.png"><img width="450" alt="Charm Crush Logo" src="https://github.com/user-attachments/assets/cf8ca3ce-8b02-43f0-9d0f-5a331488da4b" /></a><br />
     <a href="https://github.com/charmbracelet/crush/releases"><img src="https://img.shields.io/github/release/charmbracelet/crush" alt="Latest Release"></a>

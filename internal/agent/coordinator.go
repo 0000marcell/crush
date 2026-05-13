@@ -347,7 +347,8 @@ func getProviderOptions(model Model, providerCfg config.ProviderConfig) fantasy.
 		}
 	case openaicompat.Name, hyper.Name:
 		_, hasReasoningEffort := mergedOptions["reasoning_effort"]
-		if !hasReasoningEffort && model.ModelCfg.ReasoningEffort != "" {
+		isCopilot := providerCfg.ID == string(catwalk.InferenceProviderCopilot)
+		if !hasReasoningEffort && model.ModelCfg.ReasoningEffort != "" && !isCopilot {
 			mergedOptions["reasoning_effort"] = model.ModelCfg.ReasoningEffort
 		}
 
